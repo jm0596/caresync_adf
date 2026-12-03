@@ -104,7 +104,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "INSERT INTO ctrl.audit_log(adf_run_id,table_id,stage,status,start_time)   VALUES(@{pipeline().parameters.adf_run_id},@{item().table_id},SOURCE_TO_SILVER,INSERT_IN_PROGRESS,SYSUTCDATETIME())",
+											"value": "INSERT INTO ctrl.audit_log(adf_run_id,table_id,stage,status,start_time)   VALUES('@{pipeline().parameters.adf_run_id}','@{item().table_id}','SOURCE_TO_SILVER','INSERT_IN_PROGRESS',SYSUTCDATETIME())",
 											"type": "Expression"
 										}
 									}
