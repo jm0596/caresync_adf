@@ -6,19 +6,19 @@
 			"value": "caresync-adb"
 		},
 		"AzureDataLakeStorage1_properties_typeProperties_url": {
-			"value": "https://caresync1storageaccount.dfs.core.windows.net/"
+			"value": "https://caresync4storageaccount.dfs.core.windows.net/"
 		},
 		"AzureKeyVault1_properties_typeProperties_baseUrl": {
-			"value": "https://caresync1keyvault.vault.azure.net/"
+			"value": "https://Vault4CareSync.vault.azure.net/"
 		},
 		"AzureSqlDatabase1_properties_typeProperties_server": {
-			"value": "caresyncsqlserver.database.windows.net"
+			"value": "sqlserver4caresync.database.windows.net"
 		},
 		"AzureSqlDatabase1_properties_typeProperties_database": {
-			"value": "caresyncsqldb"
+			"value": "CareSync-SQLDB"
 		},
 		"AzureSqlDatabase1_properties_typeProperties_userName": {
-			"value": "caresyncsqlserver"
+			"value": "caresync-admin"
 		},
 		"PostgreSql1_properties_typeProperties_server": {
 			"value": "ep-silent-dawn-bd21b7d7-pooler.c-8.us-east-2.aws.neon.tech"
@@ -28,6 +28,9 @@
 		},
 		"PostgreSql1_properties_typeProperties_username": {
 			"value": "neondb_owner"
+		},
+		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"value": "1203-085217-07at6tnc"
 		}
 	}
 }

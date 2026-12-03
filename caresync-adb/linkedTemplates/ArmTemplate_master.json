@@ -9,23 +9,23 @@
 		},
 		"AzureDataLakeStorage1_properties_typeProperties_url": {
 			"type": "string",
-			"defaultValue": "https://caresync1storageaccount.dfs.core.windows.net/"
+			"defaultValue": "https://caresync4storageaccount.dfs.core.windows.net/"
 		},
 		"AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"type": "string",
-			"defaultValue": "https://caresync1keyvault.vault.azure.net/"
+			"defaultValue": "https://Vault4CareSync.vault.azure.net/"
 		},
 		"AzureSqlDatabase1_properties_typeProperties_server": {
 			"type": "string",
-			"defaultValue": "caresyncsqlserver.database.windows.net"
+			"defaultValue": "sqlserver4caresync.database.windows.net"
 		},
 		"AzureSqlDatabase1_properties_typeProperties_database": {
 			"type": "string",
-			"defaultValue": "caresyncsqldb"
+			"defaultValue": "CareSync-SQLDB"
 		},
 		"AzureSqlDatabase1_properties_typeProperties_userName": {
 			"type": "string",
-			"defaultValue": "caresyncsqlserver"
+			"defaultValue": "caresync-admin"
 		},
 		"PostgreSql1_properties_typeProperties_server": {
 			"type": "string",
@@ -38,6 +38,10 @@
 		"PostgreSql1_properties_typeProperties_username": {
 			"type": "string",
 			"defaultValue": "neondb_owner"
+		},
+		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"type": "string",
+			"defaultValue": "1203-085217-07at6tnc"
 		},
 		"containerUri": {
 			"type": "string",
@@ -89,6 +93,9 @@
 					},
 					"PostgreSql1_properties_typeProperties_username": {
 						"value": "[parameters('PostgreSql1_properties_typeProperties_username')]"
+					},
+					"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+						"value": "[parameters('AzureDatabricks1_properties_typeProperties_existingClusterId')]"
 					}
 				}
 			},
