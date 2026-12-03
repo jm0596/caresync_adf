@@ -104,7 +104,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "INSERT INTO ctrl.audit_log(adf_run_id,table_id,stage,status,start_time)   VALUES('@{pipeline().parameters.adf_run_id}','@{item().table_id}','SOURCE_TO_SILVER','INSERT_IN_PROGRESS',SYSUTCDATETIME())",
+											"value": "INSERT INTO ctrl.audit_log\n    (adf_run_id, table_id, stage, status, start_time)\nVALUES\n    ('@{pipeline().parameters.adf_run_id}',\n     '@{item().table_id}',\n     'SOURCE_TO_SILVER',\n     'INSERT_IN_PROGRESS',\n     SYSUTCDATETIME());",
 											"type": "Expression"
 										}
 									}
@@ -140,7 +140,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "UPDATE ctrl.audit_log\n\nstatus = 'FAILED',\nend_time = SYSUTCDATETIME()\n\nWHERE adf_run_id= '@{pipeline().parameters.adf_run_id}' AND table_id= '@{item().table_id}'",
+											"value": "UPDATE ctrl.audit_log\n\nstatus = 'FAILED',\nend_time = SYSUTCDATETIME()\n\nWHERE adf_run_id= '@{pipeline().parameters.adf_run_id}' AND table_id= '@{item().table_id}';",
 											"type": "Expression"
 										}
 									}
