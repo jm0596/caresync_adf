@@ -5,7 +5,7 @@
 		"type": "AzureSqlDatabase",
 		"typeProperties": {
 			"server": "sqlserver4caresync.database.windows.net",
-			"database": "caresyncsqldb",
+			"database": "CareSync-SQLDB",
 			"encrypt": "mandatory",
 			"trustServerCertificate": false,
 			"authenticationType": "SQL",
