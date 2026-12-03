@@ -89,7 +89,7 @@
 							"dependsOn": [],
 							"policy": {
 								"timeout": "0.12:00:00",
-								"retry": 0,
+								"retry": 2,
 								"retryIntervalInSeconds": 30,
 								"secureOutput": false,
 								"secureInput": false
@@ -104,7 +104,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "INSERT INTO ctrl.audit_log\n    (adf_run_id, table_id, stage, status, start_time)\nVALUES\n    ('@{pipeline().parameters.adf_run_id}',\n     '@{item().table_id}',\n     'SOURCE_TO_SILVER',\n     'IN PROGRESS',\n     SYSUTCDATETIME());",
+											"value": "INSERT INTO ctrl.audit_log\n    (adf_run_id, table_id, stage, status, start_time)\nVALUES\n    ('@{pipeline().parameters.adf_run_id}',\n     @{item().table_id},\n     'SOURCE_TO_SILVER',\n     'IN PROGRESS',\n     SYSUTCDATETIME());",
 											"type": "Expression"
 										}
 									}
@@ -125,7 +125,7 @@
 							],
 							"policy": {
 								"timeout": "0.12:00:00",
-								"retry": 0,
+								"retry": 2,
 								"retryIntervalInSeconds": 30,
 								"secureOutput": false,
 								"secureInput": false
@@ -140,7 +140,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "UPDATE ctrl.audit_log\n\nstatus = 'FAILED',\nend_time = SYSUTCDATETIME()\n\nWHERE adf_run_id= '@{pipeline().parameters.adf_run_id}' AND table_id= '@{item().table_id}';",
+											"value": "UPDATE ctrl.audit_log\n\nSET status = 'FAILED',\nend_time = SYSUTCDATETIME()\n\nWHERE adf_run_id= '@{pipeline().parameters.adf_run_id}' AND table_id= @{item().table_id};",
 											"type": "Expression"
 										}
 									}
