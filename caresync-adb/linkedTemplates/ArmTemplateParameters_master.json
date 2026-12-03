@@ -8,6 +8,9 @@
 		"AzureDataLakeStorage1_properties_typeProperties_url": {
 			"value": "https://caresync4storageaccount.dfs.core.windows.net/"
 		},
+		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"value": "1203-085217-07at6tnc"
+		},
 		"AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"value": "https://Vault4CareSync.vault.azure.net/"
 		},
@@ -28,9 +31,6 @@
 		},
 		"PostgreSql1_properties_typeProperties_username": {
 			"value": "neondb_owner"
-		},
-		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
-			"value": "1203-085217-07at6tnc"
 		},
 		"containerUri": {
 			"value": ""
