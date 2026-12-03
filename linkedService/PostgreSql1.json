@@ -14,8 +14,8 @@
 					"referenceName": "AzureKeyVault1",
 					"type": "LinkedServiceReference"
 				},
-				"secretName": "postgrespassword",
-				"secretVersion": "5f63003f84fd4ac49ff872427fcb041e"
+				"secretName": "postgresql-password",
+				"secretVersion": "300465da823c419091cea2346f8ef1b4"
 			},
 			"sslMode": 2,
 			"authenticationType": "Basic"
