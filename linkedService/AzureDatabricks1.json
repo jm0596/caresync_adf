@@ -1,0 +1,20 @@
+{
+	"name": "AzureDatabricks1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405606773191835.15.azuredatabricks.net",
+			"accessToken": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "AzureKeyVault1",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "DataBricksAccessToken",
+				"secretVersion": "7ba3497e9b58401f8fd1d4170c41aa50"
+			},
+			"existingClusterId": "1203-085217-07at6tnc"
+		}
+	}
+}
