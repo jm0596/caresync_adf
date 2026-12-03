@@ -1,0 +1,16 @@
+{
+	"name": "caresync-adb",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "australiaeast",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "679fd76e-7837-45cd-8b80-2d4678981040",
+		"tenantId": "1d017be4-37b4-4645-9e5c-4d74c57ef887"
+	}
+}
