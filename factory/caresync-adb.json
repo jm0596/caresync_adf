@@ -1,6 +1,12 @@
 {
 	"name": "caresync-adb",
 	"properties": {
+		"globalParameters": {
+			"email_recepient": {
+				"type": "string",
+				"value": "jithin0596@gmail.com"
+			}
+		},
 		"trustModeClaimForMi": {
 			"value": "Disabled",
 			"editable": true,
