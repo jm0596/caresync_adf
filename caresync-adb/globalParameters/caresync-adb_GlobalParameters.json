@@ -1,1 +1,14 @@
-{}
+{
+	"email_recepient": {
+		"type": "string",
+		"value": "jithin0596@gmail.com"
+	},
+	"env": {
+		"type": "string",
+		"value": "DEV"
+	},
+	"logic_apps_url": {
+		"type": "string",
+		"value": "https://prod-31.australiaeast.logic.azure.com:443/workflows/d0313cd0265e438586572f329f9cf970/triggers/When_an_HTTP_request_is_received/paths/invoke?api-version=2016-10-01&sp=%2Ftriggers%2FWhen_an_HTTP_request_is_received%2Frun&sv=1.0&sig=-QiOa4Ri0_WA40OCSH3N-edsN1eGsJWHHuj-NBlKbrU"
+	}
+}
