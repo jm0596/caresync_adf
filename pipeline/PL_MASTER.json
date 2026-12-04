@@ -17,7 +17,7 @@
 					},
 					"waitOnCompletion": true,
 					"parameters": {
-						"source_system": "neon-postgres",
+						"source_system": "neon_postgres",
 						"adf_run_id": {
 							"value": "@pipeline().RunId",
 							"type": "Expression"
