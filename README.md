@@ -1,4 +1,4 @@
-%md
+
 # CareSync Health Network - Azure Data Factory Repository
 
 > Part of **CareSync Health Network - Metadata-Driven Data Platform on Azure & Databricks**.
